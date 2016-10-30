@@ -100,6 +100,14 @@ organization) and replacing `<repo>` with the name of the repository you created
 git clone https://github.com/<username>/<repo>.wiki.git
 ```
 
+If you are getting an error that looks something like the following:
+```
+% git clone https://github.com/<username>/<reponame>.wiki.git
+Cloning into '<reponame>.wiki'...
+fatal: remote error: access denied or repository not exported: /3/nw/3b/26/9d/135802433/72334208.wiki.git
+```
+Try going to the `Wiki` tab in the github GUI and clicking the `Create the first page` button in the center of the screen.  Click the save page button and then try rerunning the clone command. That should create the Wiki. 
+
 Next, edit the wiki to remove the default home page, then commit that change
 to your GitHub wiki. Here are the commands to do so on a Unix-like machine 
 (including Macs):
